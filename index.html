@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skywindow | Flight dashboard</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<header><div class="brand"><span class="logo">✈</span><div><strong>Skywindow</strong><small>FLIGHT OBSERVATORY</small></div></div><span id="badge">DEMO</span></header>
+<main><section class="intro"><div><p class="eyebrow">AVIATION DASHBOARD</p><h1>Explore the skies</h1><p class="muted">A live view of aircraft in your selected region.</p></div>
+<div class="controls"><label>Region<select id="region"><option value="london">London</option><option value="newyork">New York</option><option value="amsterdam">Amsterdam</option></select></label>
+<label>Feed<select id="mode"><option value="demo">Demo data</option><option value="live">OpenSky live</option></select></label><button id="refresh">Refresh</button></div></section>
+<section class="stats"><div><small>AIRCRAFT</small><b id="count">—</b></div><div><small>AIRBORNE</small><b id="airborne">—</b></div><div><small>LAST UPDATE</small><b id="updated">—</b></div></section>
+<div id="notice" role="status">Demo data is simulated.</div>
+<section class="workspace"><div id="map" aria-label="Aircraft map"></div><aside><h2>Aircraft list</h2><input id="search" placeholder="Search callsign or country" aria-label="Search aircraft"><div id="list"></div></aside></section>
+<section id="details"><h2>Aircraft details</h2><p>Select an aircraft on the map or in the list.</p></section>
+</main><footer>Map © OpenStreetMap contributors · Live positions from OpenSky Network · Coverage varies</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script type="module" src="/app.js"></script>
+</body></html>
