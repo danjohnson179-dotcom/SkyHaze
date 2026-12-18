@@ -6,7 +6,7 @@ if (window.L) {
  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors',maxZoom:19}).addTo(map);
  markers=L.layerGroup().addTo(map);
 } else $('map').textContent='Map library unavailable. Aircraft list remains available.';
-function demo(region) {
+function demo(region) { 
  const [lat,lon]=centers[region];
  const names=['BAW218','EZY42KP','KLM1004','VIR12','DLH908','RYR6MT','SWR19','AFR168','UAE7','IBE316'];
  return names.map((callsign,i)=>({id:'demo'+i,callsign,country:['United Kingdom','Netherlands','Germany'][i%3],
